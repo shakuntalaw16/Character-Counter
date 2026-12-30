@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Character Counter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+<h2>Character Counter</h2>
+<textarea id="text" onkeyup="countText()"></textarea>
+<div class="counters">
+  <div class="box"><span id="chars">0</span>Characters</div>
+  <div class="box"><span id="words">0</span>Words</div>
+  <div class="box"><span id="left">100</span>Left</div>
+</div>
+<button style="background:#64748b" onclick="clearText()">Clear</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
